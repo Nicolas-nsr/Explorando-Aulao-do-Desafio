@@ -1,4 +1,8 @@
-<<<<<<< HEAD
+npm install express body-parser jsonwebtoken swagger-ui-express
+npm start
+# Explorando-Aula-do-Desafio
+O objetivo era realizar uma exploração além dos exemplos aprendidos em aula: criar uma aplicação em API, criar uma documentação em Swagger para testar e uma aplicação de frontend.
+
 # Bing Rewards Executor API
 
 API REST para executar pesquisas e ganhar pontos do Microsoft Rewards.
@@ -40,7 +44,3 @@ O servidor estará disponível em `http://localhost:3000`.
 
 ## Documentação Swagger
 Acesse `/swagger` para visualizar e testar os endpoints da API.
-=======
-# Explorando-Aula-do-Desafio
-O objetivo era realizar uma exploração além dos exemplos aprendidos em aula: criar uma aplicação em API, criar uma documentanção em  swegger para testar e uma aplicação de frontend . 
->>>>>>> 174d6e7a18df29bd4e6ea967895f4309273d5f8b
