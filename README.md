@@ -44,3 +44,4 @@ O servidor estará disponível em `http://localhost:3000`.
 
 ## Documentação Swagger
 Acesse `/swagger` para visualizar e testar os endpoints da API.
+# Explorando-Aulao-do-Desafio
