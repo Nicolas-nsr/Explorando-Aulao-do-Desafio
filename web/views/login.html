@@ -1,0 +1,18 @@
+<form method="POST" action="/login" class="box">
+  <div class="field">
+    <label class="label">Email</label>
+    <div class="control">
+      <input class="input" type="email" name="email" required>
+    </div>
+  </div>
+  <div class="field">
+    <label class="label">Senha</label>
+    <div class="control">
+      <input class="input" type="password" name="password" required>
+    </div>
+  </div>
+  <button class="button is-primary" type="submit">Entrar</button>
+  {{#if error}}
+    <p class="error-message">{{error}}</p>
+  {{/if}}
+</form>

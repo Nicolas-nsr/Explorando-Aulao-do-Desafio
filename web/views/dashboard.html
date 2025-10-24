@@ -1,0 +1,23 @@
+<div class="box">
+  <h2 class="subtitle">Bem-vindo, {{email}}</h2>
+  <p>Pontos: <strong>{{points}}</strong></p>
+  <form method="POST" action="/search" class="field is-grouped">
+    <input class="input" type="text" name="query" placeholder="Pesquisar..." required>
+    <button class="button is-link" type="submit">Pesquisar</button>
+  </form>
+  <form method="POST" action="/search/random" style="margin-top:1em;">
+    <button class="button is-info" type="submit">Pesquisa Aleatória</button>
+  </form>
+  <form method="POST" action="/logout" style="margin-top:1em;">
+    <button class="button is-danger" type="submit">Sair</button>
+  </form>
+  {{#if error}}
+    <p class="error-message">{{error}}</p>
+  {{/if}}
+  {{#if searchResult}}
+    <div class="notification is-success" style="margin-top:1em;">
+      Pesquisa realizada: <strong>{{searchResult.query}}</strong><br>
+      Pontos: <strong>{{searchResult.points}}</strong>
+    </div>
+  {{/if}}
+</div>
